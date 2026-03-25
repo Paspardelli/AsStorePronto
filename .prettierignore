@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+build
+*.min.js
+pnpm-lock.yaml
+package-lock.json
+.env.local
+.env.*.local
+test-database.js
